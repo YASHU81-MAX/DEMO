@@ -1,2 +1,8 @@
 asdfghjklqwertyuiopzxcvbnm
+<<<<<<< HEAD
 asdfghjklpoiuytrewqazxcvbnmkiuytfvbnjytrdcvbnm,5214786322587\][pkjhgresxcvbhytrdvb
+=======
+
+123456789 987654321
+>>>>>>> Bujji
+ jgfhtuwetgvu'
